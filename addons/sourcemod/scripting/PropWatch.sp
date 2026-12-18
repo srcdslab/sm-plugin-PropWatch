@@ -45,7 +45,7 @@ public Plugin myinfo =
 	name = "PropWatch",
 	author = "ire.",
 	description = "Automatically teleport and infect players who shoot props of their teammates",
-	version = "1.7.8"
+	version = "1.7.9"
 };
 
 public APLRes AskPluginLoad2(Handle myself, bool late, char[] error, int err_max)
